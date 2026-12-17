@@ -1,0 +1,23 @@
+{
+  "background_color": "#ffffff",
+  "description": "CMI East Africa Region (St. Thomas Region) — Liturgical Companion, Pray, Meditate, Missions, Social Hub &amp; M-Pesa Giving",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "CMI EAST AFRICA",
+  "orientation": "portrait",
+  "scope": "/",
+  "short_name": "CMI EA",
+  "start_url": "/",
+  "theme_color": "#eaeaf7",
+  "id": "CMI-EAST-AFRICA",
+  "lang": "en",
+  "prefer_related_applications": true,
+  "categories": [
+    "books",
+    "lifestyle",
+    "networking"
+  ],
+  "edge_side_panel": {
+    "preferred_width": 0
+  }
+}
